@@ -119,14 +119,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         knowsAbout: ["Design gráfico", "Branding", "Identidade visual", "Impressão", "Personalização de camisetas", "Comunicação visual", "Placas e sinalização"]
       })
     }],
-    links: [
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&display=swap" },
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-    ],
+
   }),
   shellComponent: RootShell,
   component: RootComponent,
