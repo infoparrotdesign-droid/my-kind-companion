@@ -86,7 +86,39 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "pt_MZ" },
       { name: "twitter:card", content: "summary_large_image" },
-          ],
+      { name: "theme-color", content: "#1a2d44" },
+    ],
+    links: [
+      { rel: "canonical", href: "https://parrotdesigngrafico.lovable.app/" },
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&display=swap" },
+      { rel: "stylesheet", href: appCss },
+      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+    ],
+    scripts: [{
+      type: "application/ld+json",
+      children: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "@id": "https://parrotdesigngrafico.lovable.app/#business",
+        name: "Parrot",
+        url: "https://parrotdesigngrafico.lovable.app/",
+        description: "Design gráfico, branding, impressão, personalização e comunicação visual para empresas, empreendedores e eventos em Vilankulo, Inhambane, Moçambique.",
+        email: "info.parrotdesign@gmail.com",
+        telephone: "+258875492563",
+        contactPoint: [
+          { "@type": "ContactPoint", telephone: "+258875492563", contactType: "WhatsApp", availableLanguage: ["Portuguese"] },
+          { "@type": "ContactPoint", telephone: "+258845275210", contactType: "customer service", availableLanguage: ["Portuguese"] }
+        ],
+        address: { "@type": "PostalAddress", addressLocality: "Vilankulo", addressRegion: "Inhambane", addressCountry: "MZ" },
+        areaServed: [
+          { "@type": "City", name: "Vilankulo" },
+          { "@type": "AdministrativeArea", name: "Província de Inhambane" },
+          { "@type": "Country", name: "Moçambique" }
+        ],
+        sameAs: ["https://wa.me/message/GP7AS33LKICVO1"],
+        knowsAbout: ["Design gráfico", "Branding", "Identidade visual", "Impressão", "Personalização de camisetas", "Comunicação visual", "Placas e sinalização"]
+      })
+    }],
     links: [
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&display=swap" },
       {
