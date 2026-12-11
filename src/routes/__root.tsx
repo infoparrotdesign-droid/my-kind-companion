@@ -81,6 +81,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Parrot — Design Gráfico e Soluções Criativas" },
       { name: "description", content: "Parrot — Design Gráfico, impressão, personalização e soluções criativas para empresas, empreendedores e eventos em Vilankulo, Inhambane e Moçambique." },
       { name: "author", content: "Parrot" },
+      { name: "google-site-verification", content: "rv_Q0ro3hCDEvMQz80iPMpW7mN9cGEj-8OVsOZ4QpMc" },
       { property: "og:title", content: "Parrot — Design Gráfico e Soluções Criativas" },
       { property: "og:description", content: "Design gráfico, impressão, personalização e soluções criativas para marcas e negócios." },
       { property: "og:type", content: "website" },
