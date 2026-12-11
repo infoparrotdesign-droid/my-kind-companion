@@ -184,13 +184,13 @@ function ServicePage() {
       <header className="border-b border-border">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
           <Link to="/" className="text-xl font-extrabold tracking-tight text-foreground">PARROT</Link>
-          <Link to="/#servicos" className="text-sm font-semibold text-primary hover:underline">Todos os serviços</Link>
+          <a href="/#servicos" className="text-sm font-semibold text-primary hover:underline">Todos os serviços</a>
         </div>
       </header>
       <article className="mx-auto max-w-4xl px-5 py-14 md:py-20">
         <nav aria-label="Navegação estrutural" className="mb-8 text-sm text-muted-foreground">
           <Link to="/" className="hover:underline">Início</Link><span aria-hidden="true"> / </span>
-          <Link to="/#servicos" className="hover:underline">Serviços</Link><span aria-hidden="true"> / </span>
+          <a href="/#servicos" className="hover:underline">Serviços</a><span aria-hidden="true"> / </span>
           <span aria-current="page">{service.title}</span>
         </nav>
         <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-primary">Parrot · Vilankulo, Inhambane</p>
